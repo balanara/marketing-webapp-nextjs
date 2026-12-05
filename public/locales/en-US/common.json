@@ -23,7 +23,7 @@
     "copyright": "© Copyright {{ year }}"
   },
   "error": {
-    "code": "{{code}} error",
+    "code": "{{code}} error occurred",
     "componentNotFound": "Component not found.",
     "somethingWentWrong": "Something went wrong, check your url and try again"
   }
