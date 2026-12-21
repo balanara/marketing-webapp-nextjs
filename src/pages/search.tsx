@@ -8,8 +8,8 @@ import CtfPageGgl from '@src/components/features/ctf-components/ctf-page/ctf-pag
 import { getServerSideTranslations } from '@src/lib/get-serverside-translations';
 import { prefetchPromiseArr } from '@src/lib/prefetch-promise-array';
 
-const LangPage: NextPage = () => {
-  return <CtfPageGgl slug="/" />;
+const SearchPage: NextPage = () => {
+  return <CtfPageGgl slug="search" />;
 };
 
 export const getServerSideProps = async ({ locale, query }: NextPageContext) => {
@@ -62,4 +62,4 @@ export const getServerSideProps = async ({ locale, query }: NextPageContext) => 
   }
 };
 
-export default LangPage;
+export default SearchPage;
