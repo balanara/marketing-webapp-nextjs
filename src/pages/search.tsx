@@ -21,8 +21,8 @@ export const getServerSideProps = async ({ locale, query }: NextPageContext) => 
     // Default queries
     const prefetchPromises = [
       queryClient.prefetchQuery(
-        useCtfPageQuery.getKey({ slug: 'home', locale, preview }),
-        useCtfPageQuery.fetcher({ slug: 'home', locale, preview }),
+        useCtfPageQuery.getKey({ slug: 'search', locale, preview }),
+        useCtfPageQuery.fetcher({ slug: 'search', locale, preview }),
       ),
       queryClient.prefetchQuery(
         useCtfNavigationQuery.getKey({ locale, preview }),
